@@ -1,0 +1,68 @@
+:root {
+    --bg: #ffffff;
+    --card: #f8f9fb;
+    --accent: #2563eb; /* a nice blue accent */
+    --text: #1e293b; /* dark slate text */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, Arial;
+    background: linear-gradient(180deg, #ffffff 0%, #f3f4f6 100%);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 360px;
+    background: var(--card);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    margin: 8px 0;
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    color: var(--text);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 0;
+    background: var(--accent);
+    color: #ffffff;
+    font-weight: 600;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+button.link {
+    background: transparent;
+    color: var(--accent);
+    border: 0;
+    text-decoration: underline;
+    margin-top: 10px;
+}
+
+.msg {
+    color: #b91c1c; /* muted red for errors */
+    margin-top: 10px;
+}
+
+a {
+    color: var(--accent);
+}
